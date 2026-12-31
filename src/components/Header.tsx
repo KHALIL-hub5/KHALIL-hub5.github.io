@@ -84,7 +84,7 @@ export function Header({ isLight, onThemeToggle }: HeaderProps) {
           >
             {isLight ? <Moon size={18} /> : <Sun size={18} />}
           </button>
-          <a className="header-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+          <a className="header-cta" href="#contact-form" onClick={() => setMenuOpen(false)}>Let’s talk <span aria-hidden="true">↗</span></a>
           <button
             className="menu-toggle"
             type="button"

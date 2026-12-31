@@ -23,7 +23,7 @@ export default tseslint.config(
     },
   },
   {
-    files: ['vite.config.ts', 'tailwind.config.ts', 'eslint.config.js', 'postcss.config.js'],
+    files: ['vite.config.ts', 'tailwind.config.ts', 'eslint.config.js', 'postcss.config.js', 'api/**/*.ts', 'tests/**/*.mjs'],
     languageOptions: {
       globals: globals.node,
     },

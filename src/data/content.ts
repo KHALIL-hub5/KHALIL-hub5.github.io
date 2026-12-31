@@ -1,5 +1,6 @@
 import { portfolioProjects } from './projects'
 import { experience } from './experience'
+import { contactEmail } from './contactForm'
 import type { ProjectCategory, ProjectRecord } from './projects'
 
 export type { ProjectCategory, ProjectIcon, RepositoryStatus } from './projects'
@@ -108,8 +109,8 @@ export const content = {
     { title: 'Poject1', href: 'https://github.com/KHALIL-hub5/Poject1' },
   ],
   contact: {
-    email: 'khalildjaidja510@gmail.com',
-    emailHref: 'mailto:khalildjaidja510@gmail.com',
+    email: contactEmail,
+    emailHref: `mailto:${contactEmail}`,
     github: 'https://github.com/KHALIL-hub5',
     linkedin: { url: undefined, status: 'coming-soon' } satisfies SocialProfile,
     upwork: { url: undefined, status: 'coming-soon' } satisfies SocialProfile,
@@ -119,11 +120,10 @@ export const content = {
     title: 'Let’s make something useful.',
     description: 'Open to freelance work, internships, and good conversations about software, AI, or networks.',
     action: 'Get in touch',
-    emailLabel: 'Email:',
+    emailLabel: 'Email',
     githubLabel: 'GitHub',
     linkedinLabel: 'LinkedIn',
     upworkLabel: 'Upwork',
-    profileComingSoon: 'Profile link coming soon',
   },
   footer: {
     attribution: 'Designed & built by',

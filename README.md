@@ -19,6 +19,7 @@ npm run preview
 ```
 
 Run the configured lint checks with `npm run lint`.
+Run the contact API tests with `npm test` on Node.js 22 or newer. The tests mock Formspree and send no email.
 
 ## Edit portfolio content
 
@@ -31,6 +32,18 @@ The hero portrait is stored at `public/khalil-profile.webp`. Replace that file t
 The CV button expects a PDF at `public/Khalil_CV.pdf`. Add your CV file there before publishing; the repository intentionally does not contain a fabricated CV.
 
 The color theme is switched with the sun/moon button and saved in browser local storage.
+
+## Contact form on Vercel
+
+The form submits to the Vercel function at `/api/contact`. The function validates the fields, adds a UTC submission timestamp, and posts to Formspree. The GitHub Pages site uses the same Vercel endpoint. Formspree handles email notifications, spam filtering, and the shared rate limit.
+
+1. Create a [free Formspree account](https://formspree.io/register) with `khalildjaidja510@gmail.com` and verify the address.
+2. In the [Formspree dashboard](https://formspree.io/forms), choose **+ → New Form**. Select `khalildjaidja510@gmail.com` as the target email and check that the Email action is enabled in **Workflow**. The `email` submission field sets Reply-To.
+3. Under **Integration**, copy the ID from `https://formspree.io/f/<form-id>`. In the existing Vercel project's **Settings → Environment Variables**, set `FORMSPREE_FORM_ID` to the ID for **Production**. This integration does not require a Formspree API key.
+4. For an additional spam check, set **Restrict to Domain** to `khalil-djaidja.vercel.app` in Formspree's project settings. The Vercel function sends that site's referrer on behalf of the website. If a hosted CAPTCHA challenge is enabled, it must support AJAX submissions without redirecting visitors. The form also rejects filled honeypot fields before forwarding them.
+5. Push to `main` or redeploy the existing production deployment after editing the environment variable. Submit one clearly labeled test on the live site. Check its entry in Formspree, receipt in Gmail, and the Reply-To header. Formspree acceptance and Gmail delivery are separate checks.
+
+For local delivery testing, use `vercel dev` linked to the existing project and configure a separate development form ID. Vite's standalone development and preview servers only serve the frontend.
 
 ## Project showroom
 
@@ -52,7 +65,6 @@ The Vite base path is `/`, matching this `KHALIL-hub5.github.io` repository.
 
 ## TODO before publishing
 
-- Replace the visible `[email]` placeholder in `src/data/content.ts` with a real contact address.
 - Add the LinkedIn and Upwork profile URLs in `src/data/content.ts`.
 - Update experience dates in [`src/data/experience.ts`](./src/data/experience.ts) when a placement changes.
 - Add the Gestion Maintenance short description.

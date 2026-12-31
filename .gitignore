@@ -1,6 +1,9 @@
 node_modules/
 dist/
 *.tsbuildinfo
+.env*
+!.env.example
+.vercel/
 
 chat.json
 HANDOFF_STATE.txt
