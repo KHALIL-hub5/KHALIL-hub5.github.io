@@ -14,7 +14,7 @@ export type Project = ProjectRecord
 export const content = {
   name: 'Khalil Djaidja',
   monogram: 'KD',
-  title: 'Full-Stack Web & Mobile Developer',
+  title: 'Software Engineer',
   tagline:
     'I build useful digital products and explore the systems that keep them connected — from mobile apps to the network layer.',
   navigation: [
@@ -33,16 +33,16 @@ export const content = {
     codeStatus: 'Available for what’s next',
   },
   heroImage: {
-    src: '/khalil-profile.png',
-    alt: 'Khalil Djaidja seated in an office wearing a dark suit',
-    caption: 'Full-stack developer',
+    src: '/khalil-profile.webp',
+    alt: 'Khalil Djaidja outdoors',
+    caption: 'Software Engineer',
   },
   location: 'Algiers, Algeria',
   education: '4th-year Computer Science student at ESI Algiers',
   graduation: 'Expected 2027',
   availability: 'Available for freelance work and internships',
   about: [
-    'I’m Khalil, a computer science student and developer based in Algiers. I enjoy taking ideas from a rough brief to a useful, well-crafted product.',
+    'I’m Khalil, a software engineer and computer science student based in Algiers. I enjoy taking ideas from a rough brief to a useful, well-crafted product.',
     'My work spans full-stack web development, mobile apps, and hands-on networking. I’m especially interested in AI, cybersecurity, and the infrastructure behind reliable software.',
   ],
   aboutSection: {
@@ -132,7 +132,7 @@ export const content = {
   },
   meta: {
     description:
-      'Khalil Djaidja is a full-stack web and mobile developer and computer science student based in Algiers, Algeria, with interests in AI, cybersecurity, and networking.',
+      'Khalil Djaidja is a software engineer and computer science student based in Algiers, Algeria, with interests in AI, cybersecurity, and networking.',
     siteUrl: 'https://khalil-hub5.github.io/',
   },
 } as const

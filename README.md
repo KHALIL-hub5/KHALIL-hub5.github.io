@@ -26,7 +26,7 @@ Portfolio copy, experience, skill, contact, and metadata content lives in [`src/
 
 To add a project, add one entry to the `portfolioProjects` array in `src/data/projects.ts` with its title, description, technologies, categories, icon, and repository status. Add `repoUrl`, `liveUrl`, or `image` only when you have real values. The showroom is generated from the same records that contain its scene data. For a public repository, set `repoUrl` and `status: 'available'`; private and not-yet-ready repositories render clear badges rather than placeholder URLs. Add LinkedIn and Upwork URLs to their profile objects when available.
 
-The hero portrait is stored at `public/khalil-profile.png`. Replace that file to use a different image, and update `heroImage.alt` in `src/data/content.ts` to describe it.
+The hero portrait is stored at `public/khalil-profile.webp`. Replace that file to use a different image, and update `heroImage.alt` in `src/data/content.ts` to describe it.
 
 The CV button expects a PDF at `public/Khalil_CV.pdf`. Add your CV file there before publishing; the repository intentionally does not contain a fabricated CV.
 
